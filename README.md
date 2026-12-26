@@ -1,8 +1,8 @@
-#CompTIA Security+
+# CompTIA Security+
 Lecture Notes from the original vendor exam preparetion guide
 Author: Md Shariful Siddique
 
-##1 Fundamental Security Concepts
+## 1 Fundamental Security Concepts
 **Asset** - Anything of value to an organization e.g. people, server, software, networks, databases.
 **Threat** - Any event or condition that can cause harm to the asset. e.g. fire, flood, malicious activity.
 **Threat Agent** - A person deliverately trying to disrupt services or steal data.
@@ -27,3 +27,28 @@ Author: Md Shariful Siddique
  - Authentication
  - Authorization
  - Accounting
+
+**Security Control Categories**
+ - Manaerial / Administrative
+ - Operational
+ - Technical / Logical
+ - Physical / Environmental
+
+**Security control categories by function**
+ - Preventive
+ - Detective
+ - Corrective
+ - Directive
+ - Deterrent
+ - Compensating
+
+**Useful Linux Commands**
+ - ls -la /etc | less
+
+**Tools used in Lab**
+ - Wazuh --> SIEM (Security Information & Event Management System)
+ - DFIR-IRIS
+ - MITRE ATT&CK
+ - RDP
+    - Run --> mstsc /v:www.DomainName.com
+ - Router used --> OPNsense
